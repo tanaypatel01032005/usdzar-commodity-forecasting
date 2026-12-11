@@ -1,0 +1,47 @@
+,same_missing_pattern,max_relative_difference
+usd_zar,True,0.0
+platinum,True,4.1402096379799044e-10
+US_Sugar,True,4.177722199339862e-10
+US_Soybeans,True,0.0
+US_Soybean_Meal,True,3.2442627009627247e-10
+Nickel,False,0.0
+Hard_Red_Winter_Wheat,True,0.0
+US_Soybean_Oil,True,1.8144760562303304e-10
+Gold,True,3.7990867100366705e-10
+Silver,True,3.420124009013334e-10
+US_Copper,True,3.934240019930073e-10
+Natural_Gas,True,4.5516972705126874e-11
+US_beef,True,4.815792171255645e-10
+Orange_Juice,True,4.821808902917365e-10
+Barley,True,0.0
+Brent_Oil,True,0.0
+Lead,False,0.0
+Tin,False,0.0
+US_Cotton,True,1.3169809513808052e-10
+Maize_Feed,True,0.0
+Iron_ore_62Fe,True,0.0
+Dubai_Crude_oil,True,0.0
+Aluminium,False,0.0
+Rubber_RSS3,True,0.0
+EU_Natural_Gas,True,0.0
+Urea_Granular_FOB_Middle_East,True,0.0
+Sorghum,True,0.0
+Chromium,True,0.0
+Coal,True,0.0
+Diamond_Index,True,0.0
+Manganese,True,0.0
+Palladium,True,4.037270664334579e-10
+Newcastle coal,True,0.0
+Cocoa,True,0.0
+Coffee,True,0.0
+Corn,True,0.0
+Heating Oil,True,0.0
+Lean Hogs,True,0.0
+Oats,True,0.0
+RBOB Gasoline,True,0.0
+Rice,True,0.0
+WTI Crude Oil,True,0.0
+Rhodium,True,0.0
+DXY,True,0.0
+VIX,True,0.0
+US10Y_Yield,True,0.0

@@ -1,0 +1,285 @@
+Date,Series,Rule
+2000-04-24,platinum,bad prices removed by hand
+2000-04-25,platinum,bad prices removed by hand
+2000-04-26,platinum,bad prices removed by hand
+2000-04-21,Gold,exchange closed: last traded price
+2001-04-13,Gold,exchange closed: last traded price
+2001-09-12,Gold,exchange closed: last traded price
+2001-09-13,Gold,exchange closed: last traded price
+2002-03-29,Gold,exchange closed: last traded price
+2003-04-18,Gold,exchange closed: last traded price
+2004-04-09,Gold,exchange closed: last traded price
+2004-06-11,Gold,exchange closed: last traded price
+2004-12-24,Gold,exchange closed: last traded price
+2005-03-25,Gold,exchange closed: last traded price
+2006-04-14,Gold,exchange closed: last traded price
+2007-04-06,Gold,exchange closed: last traded price
+2008-03-21,Gold,exchange closed: last traded price
+2009-04-10,Gold,exchange closed: last traded price
+2010-04-02,Gold,exchange closed: last traded price
+2011-04-22,Gold,exchange closed: last traded price
+2012-04-06,Gold,exchange closed: last traded price
+2013-03-29,Gold,exchange closed: last traded price
+2014-04-18,Gold,exchange closed: last traded price
+2015-04-03,Gold,exchange closed: last traded price
+2016-03-25,Gold,exchange closed: last traded price
+2017-04-14,Gold,exchange closed: last traded price
+2018-03-30,Gold,exchange closed: last traded price
+2019-04-19,Gold,exchange closed: last traded price
+2020-04-10,Gold,exchange closed: last traded price
+2021-04-02,Gold,exchange closed: last traded price
+2022-04-15,Gold,exchange closed: last traded price
+2023-04-07,Gold,exchange closed: last traded price
+2024-03-29,Gold,exchange closed: last traded price
+2025-04-18,Gold,exchange closed: last traded price
+2000-04-21,Silver,exchange closed: last traded price
+2001-04-13,Silver,exchange closed: last traded price
+2001-09-12,Silver,exchange closed: last traded price
+2001-09-13,Silver,exchange closed: last traded price
+2002-03-29,Silver,exchange closed: last traded price
+2003-04-18,Silver,exchange closed: last traded price
+2004-04-09,Silver,exchange closed: last traded price
+2004-06-11,Silver,exchange closed: last traded price
+2004-12-24,Silver,exchange closed: last traded price
+2005-03-25,Silver,exchange closed: last traded price
+2006-04-14,Silver,exchange closed: last traded price
+2007-04-06,Silver,exchange closed: last traded price
+2008-03-21,Silver,exchange closed: last traded price
+2009-04-10,Silver,exchange closed: last traded price
+2010-04-02,Silver,exchange closed: last traded price
+2011-04-22,Silver,exchange closed: last traded price
+2012-04-06,Silver,exchange closed: last traded price
+2013-03-29,Silver,exchange closed: last traded price
+2014-04-18,Silver,exchange closed: last traded price
+2016-03-25,Silver,exchange closed: last traded price
+2017-04-14,Silver,exchange closed: last traded price
+2018-03-30,Silver,exchange closed: last traded price
+2019-04-19,Silver,exchange closed: last traded price
+2020-04-10,Silver,exchange closed: last traded price
+2021-04-02,Silver,exchange closed: last traded price
+2022-04-15,Silver,exchange closed: last traded price
+2023-04-07,Silver,exchange closed: last traded price
+2024-03-29,Silver,exchange closed: last traded price
+2025-04-18,Silver,exchange closed: last traded price
+2001-04-13,US_Copper,exchange closed: last traded price
+2001-09-12,US_Copper,exchange closed: last traded price
+2001-09-13,US_Copper,exchange closed: last traded price
+2002-03-29,US_Copper,exchange closed: last traded price
+2003-04-18,US_Copper,exchange closed: last traded price
+2004-04-09,US_Copper,exchange closed: last traded price
+2004-06-11,US_Copper,exchange closed: last traded price
+2004-12-24,US_Copper,exchange closed: last traded price
+2005-03-25,US_Copper,exchange closed: last traded price
+2006-04-14,US_Copper,exchange closed: last traded price
+2007-04-06,US_Copper,exchange closed: last traded price
+2007-09-03,US_Copper,exchange closed: last traded price
+2007-11-22,US_Copper,exchange closed: last traded price
+2008-03-21,US_Copper,exchange closed: last traded price
+2009-04-10,US_Copper,exchange closed: last traded price
+2009-07-03,US_Copper,exchange closed: last traded price
+2010-04-02,US_Copper,exchange closed: last traded price
+2011-04-22,US_Copper,exchange closed: last traded price
+2012-04-06,US_Copper,exchange closed: last traded price
+2012-10-29,US_Copper,exchange closed: last traded price
+2012-10-30,US_Copper,exchange closed: last traded price
+2013-03-29,US_Copper,exchange closed: last traded price
+2014-04-18,US_Copper,exchange closed: last traded price
+2015-04-03,US_Copper,exchange closed: last traded price
+2016-03-25,US_Copper,exchange closed: last traded price
+2017-04-14,US_Copper,exchange closed: last traded price
+2018-03-30,US_Copper,exchange closed: last traded price
+2019-04-19,US_Copper,exchange closed: last traded price
+2020-04-10,US_Copper,exchange closed: last traded price
+2021-04-02,US_Copper,exchange closed: last traded price
+2022-04-15,US_Copper,exchange closed: last traded price
+2023-04-07,US_Copper,exchange closed: last traded price
+2024-03-29,US_Copper,exchange closed: last traded price
+2025-04-18,US_Copper,exchange closed: last traded price
+2000-04-21,platinum,exchange closed: last traded price
+2001-04-13,platinum,exchange closed: last traded price
+2001-09-12,platinum,exchange closed: last traded price
+2001-09-13,platinum,exchange closed: last traded price
+2002-03-29,platinum,exchange closed: last traded price
+2003-04-18,platinum,exchange closed: last traded price
+2004-04-09,platinum,exchange closed: last traded price
+2004-12-24,platinum,exchange closed: last traded price
+2005-03-25,platinum,exchange closed: last traded price
+2006-04-14,platinum,exchange closed: last traded price
+2007-04-06,platinum,exchange closed: last traded price
+2007-09-03,platinum,exchange closed: last traded price
+2008-03-21,platinum,exchange closed: last traded price
+2009-04-10,platinum,exchange closed: last traded price
+2009-07-03,platinum,exchange closed: last traded price
+2010-04-02,platinum,exchange closed: last traded price
+2011-04-22,platinum,exchange closed: last traded price
+2012-04-06,platinum,exchange closed: last traded price
+2012-10-29,platinum,exchange closed: last traded price
+2012-10-30,platinum,exchange closed: last traded price
+2013-03-29,platinum,exchange closed: last traded price
+2014-04-18,platinum,exchange closed: last traded price
+2015-04-03,platinum,exchange closed: last traded price
+2016-03-25,platinum,exchange closed: last traded price
+2017-04-14,platinum,exchange closed: last traded price
+2018-03-30,platinum,exchange closed: last traded price
+2019-04-19,platinum,exchange closed: last traded price
+2020-04-10,platinum,exchange closed: last traded price
+2021-04-02,platinum,exchange closed: last traded price
+2022-04-15,platinum,exchange closed: last traded price
+2023-04-07,platinum,exchange closed: last traded price
+2024-03-29,platinum,exchange closed: last traded price
+2025-04-18,platinum,exchange closed: last traded price
+2001-04-13,WTI Crude Oil,exchange closed: last traded price
+2001-09-12,WTI Crude Oil,exchange closed: last traded price
+2001-09-13,WTI Crude Oil,exchange closed: last traded price
+2002-03-29,WTI Crude Oil,exchange closed: last traded price
+2003-04-18,WTI Crude Oil,exchange closed: last traded price
+2004-04-09,WTI Crude Oil,exchange closed: last traded price
+2004-06-11,WTI Crude Oil,exchange closed: last traded price
+2004-12-24,WTI Crude Oil,exchange closed: last traded price
+2005-03-25,WTI Crude Oil,exchange closed: last traded price
+2006-04-14,WTI Crude Oil,exchange closed: last traded price
+2007-04-06,WTI Crude Oil,exchange closed: last traded price
+2007-09-03,WTI Crude Oil,exchange closed: last traded price
+2007-11-22,WTI Crude Oil,exchange closed: last traded price
+2008-03-21,WTI Crude Oil,exchange closed: last traded price
+2009-04-10,WTI Crude Oil,exchange closed: last traded price
+2009-07-03,WTI Crude Oil,exchange closed: last traded price
+2010-04-02,WTI Crude Oil,exchange closed: last traded price
+2011-04-22,WTI Crude Oil,exchange closed: last traded price
+2012-04-06,WTI Crude Oil,exchange closed: last traded price
+2012-10-29,WTI Crude Oil,exchange closed: last traded price
+2012-10-30,WTI Crude Oil,exchange closed: last traded price
+2013-03-29,WTI Crude Oil,exchange closed: last traded price
+2014-04-18,WTI Crude Oil,exchange closed: last traded price
+2015-04-03,WTI Crude Oil,exchange closed: last traded price
+2016-03-25,WTI Crude Oil,exchange closed: last traded price
+2017-04-14,WTI Crude Oil,exchange closed: last traded price
+2018-03-30,WTI Crude Oil,exchange closed: last traded price
+2019-04-19,WTI Crude Oil,exchange closed: last traded price
+2020-04-10,WTI Crude Oil,exchange closed: last traded price
+2021-04-02,WTI Crude Oil,exchange closed: last traded price
+2022-04-15,WTI Crude Oil,exchange closed: last traded price
+2023-04-07,WTI Crude Oil,exchange closed: last traded price
+2024-03-29,WTI Crude Oil,exchange closed: last traded price
+2025-04-18,WTI Crude Oil,exchange closed: last traded price
+2000-04-21,DXY,exchange closed: last traded price
+2001-04-13,DXY,exchange closed: last traded price
+2001-09-12,DXY,exchange closed: last traded price
+2001-09-13,DXY,exchange closed: last traded price
+2001-09-14,DXY,exchange closed: last traded price
+2002-03-29,DXY,exchange closed: last traded price
+2003-04-18,DXY,exchange closed: last traded price
+2004-04-09,DXY,exchange closed: last traded price
+2005-03-25,DXY,exchange closed: last traded price
+2006-04-14,DXY,exchange closed: last traded price
+2007-04-06,DXY,exchange closed: last traded price
+2007-09-03,DXY,exchange closed: last traded price
+2007-11-22,DXY,exchange closed: last traded price
+2008-03-21,DXY,exchange closed: last traded price
+2009-04-10,DXY,exchange closed: last traded price
+2009-07-03,DXY,exchange closed: last traded price
+2010-04-02,DXY,exchange closed: last traded price
+2011-04-22,DXY,exchange closed: last traded price
+2012-04-06,DXY,exchange closed: last traded price
+2012-10-29,DXY,exchange closed: last traded price
+2012-10-30,DXY,exchange closed: last traded price
+2013-03-29,DXY,exchange closed: last traded price
+2014-04-18,DXY,exchange closed: last traded price
+2015-04-03,DXY,exchange closed: last traded price
+2016-03-25,DXY,exchange closed: last traded price
+2017-04-14,DXY,exchange closed: last traded price
+2018-03-30,DXY,exchange closed: last traded price
+2019-04-19,DXY,exchange closed: last traded price
+2020-04-10,DXY,exchange closed: last traded price
+2021-04-02,DXY,exchange closed: last traded price
+2022-04-15,DXY,exchange closed: last traded price
+2023-04-07,DXY,exchange closed: last traded price
+2024-03-29,DXY,exchange closed: last traded price
+2025-04-18,DXY,exchange closed: last traded price
+2000-04-21,VIX,exchange closed: last traded price
+2001-04-13,VIX,exchange closed: last traded price
+2001-09-12,VIX,exchange closed: last traded price
+2001-09-13,VIX,exchange closed: last traded price
+2001-09-14,VIX,exchange closed: last traded price
+2002-03-29,VIX,exchange closed: last traded price
+2003-04-18,VIX,exchange closed: last traded price
+2004-04-09,VIX,exchange closed: last traded price
+2005-03-25,VIX,exchange closed: last traded price
+2006-04-14,VIX,exchange closed: last traded price
+2007-04-06,VIX,exchange closed: last traded price
+2007-09-03,VIX,exchange closed: last traded price
+2007-11-22,VIX,exchange closed: last traded price
+2008-03-21,VIX,exchange closed: last traded price
+2009-04-10,VIX,exchange closed: last traded price
+2009-07-03,VIX,exchange closed: last traded price
+2010-04-02,VIX,exchange closed: last traded price
+2011-04-22,VIX,exchange closed: last traded price
+2012-04-06,VIX,exchange closed: last traded price
+2012-10-29,VIX,exchange closed: last traded price
+2012-10-30,VIX,exchange closed: last traded price
+2013-03-29,VIX,exchange closed: last traded price
+2014-04-18,VIX,exchange closed: last traded price
+2015-04-03,VIX,exchange closed: last traded price
+2016-03-25,VIX,exchange closed: last traded price
+2017-04-14,VIX,exchange closed: last traded price
+2018-03-30,VIX,exchange closed: last traded price
+2019-04-19,VIX,exchange closed: last traded price
+2020-04-10,VIX,exchange closed: last traded price
+2021-04-02,VIX,exchange closed: last traded price
+2022-04-15,VIX,exchange closed: last traded price
+2023-04-07,VIX,exchange closed: last traded price
+2024-03-29,VIX,exchange closed: last traded price
+2025-04-18,VIX,exchange closed: last traded price
+2000-04-21,Brent_Oil,exchange closed: last traded price
+2000-04-24,Brent_Oil,exchange closed: last traded price
+2000-05-01,Brent_Oil,exchange closed: last traded price
+2000-08-28,Brent_Oil,exchange closed: last traded price
+2000-12-26,Brent_Oil,exchange closed: last traded price
+2001-04-13,Brent_Oil,exchange closed: last traded price
+2001-04-16,Brent_Oil,exchange closed: last traded price
+2001-05-07,Brent_Oil,exchange closed: last traded price
+2001-08-27,Brent_Oil,exchange closed: last traded price
+2001-12-26,Brent_Oil,exchange closed: last traded price
+2002-03-29,Brent_Oil,exchange closed: last traded price
+2002-04-01,Brent_Oil,exchange closed: last traded price
+2002-05-06,Brent_Oil,exchange closed: last traded price
+2002-06-03,Brent_Oil,exchange closed: last traded price
+2002-06-04,Brent_Oil,exchange closed: last traded price
+2002-08-26,Brent_Oil,exchange closed: last traded price
+2002-12-26,Brent_Oil,exchange closed: last traded price
+2003-04-18,Brent_Oil,exchange closed: last traded price
+2003-04-21,Brent_Oil,exchange closed: last traded price
+2003-05-05,Brent_Oil,exchange closed: last traded price
+2003-08-25,Brent_Oil,exchange closed: last traded price
+2003-12-26,Brent_Oil,exchange closed: last traded price
+2004-04-09,Brent_Oil,exchange closed: last traded price
+2004-04-12,Brent_Oil,exchange closed: last traded price
+2004-05-03,Brent_Oil,exchange closed: last traded price
+2004-08-30,Brent_Oil,exchange closed: last traded price
+2004-12-27,Brent_Oil,exchange closed: last traded price
+2004-12-28,Brent_Oil,exchange closed: last traded price
+2005-01-03,Brent_Oil,exchange closed: last traded price
+2005-03-25,Brent_Oil,exchange closed: last traded price
+2005-03-28,Brent_Oil,exchange closed: last traded price
+2005-05-02,Brent_Oil,exchange closed: last traded price
+2005-08-29,Brent_Oil,exchange closed: last traded price
+2006-04-14,Brent_Oil,exchange closed: last traded price
+2007-04-06,Brent_Oil,exchange closed: last traded price
+2008-03-21,Brent_Oil,exchange closed: last traded price
+2009-04-10,Brent_Oil,exchange closed: last traded price
+2010-04-02,Brent_Oil,exchange closed: last traded price
+2011-04-22,Brent_Oil,exchange closed: last traded price
+2012-04-06,Brent_Oil,exchange closed: last traded price
+2013-03-29,Brent_Oil,exchange closed: last traded price
+2014-04-18,Brent_Oil,exchange closed: last traded price
+2015-04-03,Brent_Oil,exchange closed: last traded price
+2016-03-25,Brent_Oil,exchange closed: last traded price
+2017-04-14,Brent_Oil,exchange closed: last traded price
+2018-03-30,Brent_Oil,exchange closed: last traded price
+2019-04-19,Brent_Oil,exchange closed: last traded price
+2020-04-10,Brent_Oil,exchange closed: last traded price
+2021-04-02,Brent_Oil,exchange closed: last traded price
+2022-04-15,Brent_Oil,exchange closed: last traded price
+2023-04-07,Brent_Oil,exchange closed: last traded price
+2024-03-29,Brent_Oil,exchange closed: last traded price
+2025-04-18,Brent_Oil,exchange closed: last traded price
